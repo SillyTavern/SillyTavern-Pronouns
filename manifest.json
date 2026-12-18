@@ -11,5 +11,8 @@
     "hooks": {
         "activate": "init",
         "clean": "clean"
+    },
+    "i18n": {
+        "fr-fr": "i18n/fr-fr.json"
     }
 }
